@@ -1,0 +1,21 @@
+Ai_Pedestrian_Detection_Analysis/
+ |--Input_Video/
+ |--Output_Video/
+ |--reports/
+ |--Screenshots/
+ |--Main.py
+ |--Requirement.txt
+ |--Readme.md
+
+ # Library #
+Ultralytics-- YOLO pedestrian detection
+Opencv-python--Read and display video
+Pandas-- Organize detection data
+Openpyxl--Generate Excel reports
+
+AI Pedestrian Detection
+│
+├── .venv
+├── requirements.txt
+└── main.py
+
